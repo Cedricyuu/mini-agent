@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+ <defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#6279dd"/><stop offset=".55" stop-color="#b6dafa"/><stop offset=".92" stop-color="#f8cbbb"/></linearGradient>
+  <linearGradient id="hills" x1="0" x2="1" y1=".4" y2=".6"><stop stop-color="#3f56a2"/><stop offset="1" stop-color="#212f69"/></linearGradient>
+ </defs>
+ <rect width="72" height="72" fill="url(#sky)"/>
+ <circle cx="46" cy="25" r="8.5" fill="#fff6d5"/>
+ <path d="M0 28h22l-6-2H0m33-7h35l-19 2h-9" fill="#eff0fc"/>
+ <path d="M0 48l18-16 8 8 11-5 18 9 17-14v42H0" fill="#7590d2"/>
+ <path d="M0 42l29 5 13 6 14-16 16 6v29H0" fill="#5869bb"/>
+ <path d="M0 35l35 19 9 2 28-12v28H0" fill="url(#hills)"/>
+</svg>
